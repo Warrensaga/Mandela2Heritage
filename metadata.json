@@ -1,0 +1,6 @@
+{
+  "name": "Mandela Heritage Furnitures",
+  "description": "Stylish Comfort Transcending Time - Premium hand-crafted home & office furniture delivered across Nairobi & Kenya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
